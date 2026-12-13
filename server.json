@@ -8,11 +8,14 @@
     "url": "https://github.com/arif-js/agentsensor",
     "source": "github"
   },
+  "websiteUrl": "https://github.com/arif-js/agentsensor#readme",
   "packages": [
     {
       "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "agentsensor-mcp",
       "version": "0.1.2",
+      "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
       }
