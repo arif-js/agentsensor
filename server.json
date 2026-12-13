@@ -5,8 +5,8 @@
   "description": "Zero-config runtime & browser error sensor for AI coding agents via MCP.",
   "version": "0.1.2",
   "repository": {
-    "type": "git",
-    "url": "https://github.com/arif-js/agentsensor"
+    "url": "https://github.com/arif-js/agentsensor",
+    "source": "github"
   },
   "packages": [
     {
