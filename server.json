@@ -3,7 +3,7 @@
   "name": "io.github.arif-js/agentsensor",
   "title": "AgentSensor",
   "description": "Zero-config runtime & browser error sensor for AI coding agents via MCP.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "repository": {
     "type": "git",
     "url": "https://github.com/arif-js/agentsensor"
@@ -12,7 +12,7 @@
     {
       "registryType": "npm",
       "identifier": "agentsensor-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       }
