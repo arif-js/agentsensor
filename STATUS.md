@@ -9,7 +9,7 @@ _Last updated: 2026-12-16 by Claude (Claude Duet)_
 | Field | Value |
 | :--- | :--- |
 | Stage | Live (Pre-release) |
-| Version | 0.1.2 (source: `package.json`) |
+| Version | 0.1.3 (source: `package.json`) |
 | Branch | main |
 | Lifecycle row | `../../../STATUS.md` → agentsensor-mcp |
 
@@ -35,11 +35,16 @@ _Last updated: 2026-12-16 by Claude (Claude Duet)_
 
 ## Session log
 
+### 2026-12-16 · Claude (Claude Duet) · Release 0.1.3
+- Changed: bumped `package.json`, `package-lock.json` and `server.json` (both fields) to 0.1.3, with Arif's approval, so the server version fix reaches npm, the MCP Registry and Glama. Tagged `v0.1.3`.
+- Verified: `npm run lint`, `npm run typecheck`, `npm run build`, `npm test` (14/14). `mcp-publisher validate` not run (not installed here); CI validates `server.json`.
+- Follow ups: workspace `Web & Others/STATUS.md` and `AGENTS.md` version rows still say 0.1.2 (outside this repo).
+
 ### 2026-12-16 · Claude (Claude Duet) · Server version fix
 - Changed: `src/mcp.ts` now reads the MCP `serverInfo.version` from `package.json` (was hard coded `0.1.0`, so 0.1.1 and 0.1.2 reported 0.1.0). Added a test that it matches `package.json`.
 - Also today, on Glama (not in this repo): the 0.1.2 build failed with a dropped connection during `npm install`; Node version set to 22, rebuilt, and Glama release 0.1.2 created.
 - Verified: `npm run lint`, `npm run typecheck`, `npm test` (14/14), `npm run build`; built server reports 0.1.2 on Node 20 and 22.
-- Follow ups: users get the fix only with the next npm publish and Glama release (Arif to decide). Workspace `STATUS.md` row not touched (no version or publish fact changed).
+- Follow ups: users get the fix with the 0.1.3 release (see entry above). Workspace `STATUS.md` row not touched (no version or publish fact changed).
 
 ### 2026-12-13 · Claude (Cowork) · Agent setup
 - Changed: created this `STATUS.md` from git history and `Web & Others/STATUS.md`; other agent files touched: CLAUDE.md, GEMINI.md.
