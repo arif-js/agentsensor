@@ -2,7 +2,7 @@
 
 > Working state for agents. Read at the start of every session, update before you finish (session protocol: `../../../../AGENTS.md`). Lifecycle and deployment facts (track, live URL, host, published version) live in `../../../STATUS.md`, row **agentsensor-mcp**. Durable rules live in `AGENTS.md`.
 
-_Last updated: 2026-12-13 by Claude (Cowork)_
+_Last updated: 2026-12-16 by Claude (Claude Duet)_
 
 ## Snapshot
 
@@ -31,9 +31,15 @@ _Last updated: 2026-12-13 by Claude (Cowork)_
 
 ## Known issues
 
-- None recorded.
+- The e2e test "auto-injects the browser sensor into /@vite/client" needs `npm run build` first (it fails on a fresh clone with no `dist/`). CI builds before testing, so CI is unaffected.
 
 ## Session log
+
+### 2026-12-16 · Claude (Claude Duet) · Server version fix
+- Changed: `src/mcp.ts` now reads the MCP `serverInfo.version` from `package.json` (was hard coded `0.1.0`, so 0.1.1 and 0.1.2 reported 0.1.0). Added a test that it matches `package.json`.
+- Also today, on Glama (not in this repo): the 0.1.2 build failed with a dropped connection during `npm install`; Node version set to 22, rebuilt, and Glama release 0.1.2 created.
+- Verified: `npm run lint`, `npm run typecheck`, `npm test` (14/14), `npm run build`; built server reports 0.1.2 on Node 20 and 22.
+- Follow ups: users get the fix only with the next npm publish and Glama release (Arif to decide). Workspace `STATUS.md` row not touched (no version or publish fact changed).
 
 ### 2026-12-13 · Claude (Cowork) · Agent setup
 - Changed: created this `STATUS.md` from git history and `Web & Others/STATUS.md`; other agent files touched: CLAUDE.md, GEMINI.md.

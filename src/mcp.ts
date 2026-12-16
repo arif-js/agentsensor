@@ -1,3 +1,4 @@
+import { createRequire } from "node:module";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
@@ -11,6 +12,11 @@ import {
   summarizeErrors,
 } from "./store.js";
 import type { ErrorEvent, Frame } from "./types.js";
+
+/** Read from package.json (one level above both `src/` and `dist/`) so it never drifts from the published version. */
+export const SERVER_VERSION: string = (
+  createRequire(import.meta.url)("../package.json") as { version: string }
+).version;
 
 const MAX_MESSAGE_CHARS = 600;
 const MAX_LINE_CHARS = 300;
@@ -276,7 +282,7 @@ export function createSensorMcpServer(options?: { explicitProject?: string }): M
   const mcpServer = new McpServer(
     {
       name: "agentsensor-mcp",
-      version: "0.1.0",
+      version: SERVER_VERSION,
     },
     {
       instructions: AGENT_INSTRUCTIONS,
