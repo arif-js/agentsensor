@@ -8,6 +8,7 @@ import {
   evaluateCheckFix,
   formatErrorDetailReport,
   formatRuntimeErrorsReport,
+  SERVER_VERSION,
 } from "../src/mcp.js";
 import { ErrorDetector, type ParsedError, signature } from "../src/parser.js";
 import {
@@ -305,6 +306,11 @@ describe("Store & Project Root Resolution", () => {
 });
 
 describe("MCP tool formatters & check_fix verdicts", () => {
+  it("reports the package.json version as the MCP server version", () => {
+    const pkg = JSON.parse(fs.readFileSync(new URL("../package.json", import.meta.url), "utf8"));
+    expect(SERVER_VERSION).toBe(pkg.version);
+  });
+
   it("formats get_runtime_errors, get_error_detail, and check_fix accurately", () => {
     const root = makeTmpDir();
     appendEvent(root, {
