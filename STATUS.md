@@ -9,7 +9,7 @@ _Last updated: 2026-12-16 by Claude (Claude Duet)_
 | Field | Value |
 | :--- | :--- |
 | Stage | Live (Pre-release) |
-| Version | 0.1.3 (source: `package.json`) |
+| Version | 0.1.5 (source: `package.json`) |
 | Branch | main |
 | Lifecycle row | `../../../STATUS.md` → agentsensor-mcp |
 
@@ -34,6 +34,11 @@ _Last updated: 2026-12-16 by Claude (Claude Duet)_
 - The e2e test "auto-injects the browser sensor into /@vite/client" needs `npm run build` first (it fails on a fresh clone with no `dist/`). CI builds before testing, so CI is unaffected.
 
 ## Session log
+
+### 2026-12-16 · Claude (Claude Duet) · Release 0.1.5
+- Changed: bumped `package.json`, `package-lock.json` and `server.json` (both fields) to 0.1.5, with Arif's approval. Glama had published a 0.1.4 build of the 0.1.3 code, and Glama can't reuse a version number, so 0.1.5 brings npm, the MCP Registry, GitHub and Glama back to one version. No code changes.
+- Verified: `npm run lint`, `npm run typecheck`, `npm run build`, `npm test` (14/14). The built server reports `serverInfo.version` 0.1.5.
+- Follow ups: Glama releases only from GitHub releases; see the release skill.
 
 ### 2026-12-16 · Claude (Claude Duet) · Release 0.1.3
 - Changed: bumped `package.json`, `package-lock.json` and `server.json` (both fields) to 0.1.3, with Arif's approval, so the server version fix reaches npm, the MCP Registry and Glama. Tagged `v0.1.3`.
