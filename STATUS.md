@@ -2,7 +2,7 @@
 
 > Working state for agents. Read at the start of every session, update before you finish (session protocol: `../../../../AGENTS.md`). Lifecycle and deployment facts (track, live URL, host, published version) live in `../../../STATUS.md`, row **agentsensor-mcp**. Durable rules live in `AGENTS.md`.
 
-_Last updated: 2026-12-16 by Claude (Claude Duet)_
+_Last updated: 2026-12-23 by Claude (Claude Code)_
 
 ## Snapshot
 
@@ -34,6 +34,11 @@ _Last updated: 2026-12-16 by Claude (Claude Duet)_
 - The e2e test "auto-injects the browser sensor into /@vite/client" needs `npm run build` first (it fails on a fresh clone with no `dist/`). CI builds before testing, so CI is unaffected.
 
 ## Session log
+
+### 2026-12-23 · Claude (Claude Code) · Dependabot config
+- Changed: added `.github/dependabot.yml` (weekly npm, monthly GitHub Actions, minor and patch updates grouped).
+- Verified: YAML parses; no code changed. Dependabot starts once this is on the default branch.
+- Follow ups: none.
 
 ### 2026-12-16 · Claude (Claude Duet) · Release 0.1.5
 - Changed: bumped `package.json`, `package-lock.json` and `server.json` (both fields) to 0.1.5, with Arif's approval. Glama had published a 0.1.4 build of the 0.1.3 code, and Glama can't reuse a version number, so 0.1.5 brings npm, the MCP Registry, GitHub and Glama back to one version. No code changes.
