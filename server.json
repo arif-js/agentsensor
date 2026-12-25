@@ -9,6 +9,13 @@
     "source": "github"
   },
   "websiteUrl": "https://github.com/arif-js/agentsensor#readme",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/arif-js/agentsensor/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "packages": [
     {
       "registryType": "npm",

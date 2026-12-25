@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/arif-js/agentsensor/main/assets/icon.png" alt="AgentSensor icon: a pulse line inside a sensor" width="112" height="112" />
+
 # AgentSensor
 
 **Zero-config runtime & browser error sensor for AI coding agents.**
